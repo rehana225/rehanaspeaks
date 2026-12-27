@@ -29,7 +29,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
-<link rel="preload" as="image" href="/images/rehana-mohamed-ewf-2026-denver-keynote.webp" type="image/webp" fetchpriority="high" />
+<link rel="preload" as="image" href="/media/rehana-stage-loop-poster.jpg" type="image/jpeg" fetchpriority="high" />
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[
 {"@type":"WebSite","@id":"https://rehanaspeaks.com/#website","url":"https://rehanaspeaks.com/","name":"Rehana Speaks","inLanguage":"en","publisher":{"@id":"https://rehanaspeaks.com/#rehana-mohamed"}},
 {"@type":"ProfilePage","@id":"https://rehanaspeaks.com/#profilepage","url":"https://rehanaspeaks.com/","name":"Rehana Mohamed | Speaker, Author, Educator & Former CFO","isPartOf":{"@id":"https://rehanaspeaks.com/#website"},"mainEntity":{"@id":"https://rehanaspeaks.com/#rehana-mohamed"},"dateModified":"2026-12-13"},
@@ -40,7 +40,8 @@
 {"@type":"Book","@id":"https://rehanaspeaks.com/books-ip/#borrowed-clarity","name":"Borrowed Clarity: Why Smart Founders Are Still Making Financial Decisions in the Dark","isbn":"9798995613503","author":{"@id":"https://rehanaspeaks.com/#rehana-mohamed"},"image":"https://rehanaspeaks.com/images/borrowed-clarity-book-cover.jpg"},
 {"@type":"Book","@id":"https://rehanaspeaks.com/books-ip/#satin-gloves-book","name":"Satin Gloves: Why Capable Teens Stop Executing and How to Change It","isbn":"9798995613510","author":{"@id":"https://rehanaspeaks.com/#rehana-mohamed"},"image":"https://rehanaspeaks.com/images/satin-gloves-book-cover.jpg"},
 {"@type":"Book","@id":"https://rehanaspeaks.com/books-ip/#mula-momma-book","name":"Mula Momma: The Household Systems Method","isbn":"9798995613527","author":{"@id":"https://rehanaspeaks.com/#rehana-mohamed"},"image":"https://rehanaspeaks.com/images/mula-momma-book-cover.jpg"},
-{"@type":"VideoObject","@id":"https://rehanaspeaks.com/#speaking-excerpt","name":"Salary vs. Benefits: How to Evaluate Your First Job Offer","description":"Speaking excerpt: Rehana Mohamed teaches Maricopa High School seniors how to evaluate a first job offer, after an introduction from Maricopa Unified School District.","thumbnailUrl":"https://i.ytimg.com/vi/qcR1nR7zWB4/maxresdefault.jpg","uploadDate":"2026-12-09T12:24:35-08:00","duration":"PT9M34S","contentUrl":"https://www.youtube.com/watch?v=qcR1nR7zWB4","embedUrl":"https://www.youtube-nocookie.com/embed/qcR1nR7zWB4","author":{"@id":"https://rehanaspeaks.com/#rehana-mohamed"}}
+{"@type":"VideoObject","@id":"https://rehanaspeaks.com/#speaking-excerpt","name":"Salary vs. Benefits: How to Evaluate Your First Job Offer","description":"Speaking excerpt: Rehana Mohamed teaches Maricopa High School seniors how to evaluate a first job offer, after an introduction from Maricopa Unified School District.","thumbnailUrl":"https://i.ytimg.com/vi/qcR1nR7zWB4/maxresdefault.jpg","uploadDate":"2026-12-09T12:24:35-08:00","duration":"PT9M34S","contentUrl":"https://www.youtube.com/watch?v=qcR1nR7zWB4","embedUrl":"https://www.youtube-nocookie.com/embed/qcR1nR7zWB4","author":{"@id":"https://rehanaspeaks.com/#rehana-mohamed"}},
+{"@type":"VideoObject","@id":"https://rehanaspeaks.com/#stage-highlights","name":"Keynote Speaker for Women’s Events | Rehana Mohamed | Stage Highlights","description":"Silent stage highlights of Rehana Mohamed presenting at the Executive Women’s Forum 2026 Annual Conference in Denver, Colorado.","thumbnailUrl":"https://i.ytimg.com/vi/Oxu-EwfBjns/maxresdefault.jpg","uploadDate":"2026-12-27","duration":"PT21S","contentUrl":"https://www.youtube.com/watch?v=Oxu-EwfBjns","embedUrl":"https://www.youtube-nocookie.com/embed/Oxu-EwfBjns","author":{"@id":"https://rehanaspeaks.com/#rehana-mohamed"}}
 ]}</script>
 <style>
   :root {
@@ -156,6 +157,10 @@
   .player iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
   .watch-meta { margin-top: 1.1rem; display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; font-size: .8rem; color: var(--cream-55); }
   .watch-note { margin-top: 2rem; padding-top: 1.6rem; border-top: 1px solid var(--rule-soft); font-size: .88rem; line-height: 1.7; color: var(--cream-70); }
+  .stage-row { margin-top: 4.5rem; padding-top: 4rem; border-top: 1px solid var(--rule-soft); }
+  #stage-video { scroll-margin-top: 6rem; }
+  .stage-h { font-family: var(--serif); font-weight: 300; font-size: 2rem; line-height: 1.2; margin-bottom: 1rem; }
+  .stage-p { line-height: 1.8; color: var(--cream-70); margin-bottom: 1.8rem; }
 
   /* 4 TOPICS */
   .topics-intro { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: end; margin-bottom: 3.5rem; }
@@ -277,6 +282,12 @@
   .buy-row a:hover { color: var(--gold); border-color: var(--gold); }
   .signing { position: relative; }
   .signing video, .signing img { width: 100%; height: auto; aspect-ratio: 464 / 848; object-fit: cover; border: 1px solid rgba(201,168,76,0.3); background: #111; }
+  video.loop { display: block; width: 100%; height: auto; object-fit: cover; background: #111; }
+  .hero-media video.loop, .rooms video.loop { aspect-ratio: 16 / 9; }
+  .diff video.loop, .invite-photo video.loop { aspect-ratio: 4 / 5; object-position: 50% 35%; }
+  .readers video.loop { aspect-ratio: 4 / 3; }
+  .signature .photo video.loop { position: absolute; inset: 0; height: 100%; }
+  .loop-toggle { z-index: 2; }
   .vid-toggle { position: absolute; right: .7rem; top: .7rem; background: rgba(13,13,13,0.7); color: var(--cream); border: 1px solid var(--rule); font-size: .62rem; letter-spacing: .14em; text-transform: uppercase; padding: .4rem .6rem; cursor: pointer; }
   .readers { margin-top: 2.6rem; display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 2.4rem; align-items: center; padding-top: 2.4rem; border-top: 1px solid var(--rule); }
   .readers img { aspect-ratio: 4 / 3; object-fit: cover; }
@@ -410,6 +421,7 @@
     .featured .inner { grid-template-columns: 1fr; gap: 1rem; }
     .featured-list { gap: .9rem 2rem; }
     .signature .photo img { aspect-ratio: 4 / 3; height: auto; }
+    .signature .photo video.loop { position: static; height: auto; aspect-ratio: 4 / 5; object-position: 50% 30%; }
     .signature-body { padding: 2.2rem 1.6rem; }
     .topics { grid-template-columns: 1fr; }
     .topic { padding: 2.2rem 1.6rem; }
@@ -477,10 +489,10 @@
     </div>
     <div class="hero-media">
       <figure>
-        <picture>
-          <source srcset="/images/rehana-mohamed-ewf-2026-denver-keynote.webp" type="image/webp" />
-          <img src="/images/rehana-mohamed-ewf-2026-denver-keynote.jpg" width="1200" height="675" fetchpriority="high" decoding="async" alt="Rehana Mohamed on stage at the Executive Women's Forum 2026 Annual Conference in Denver, seen from the back of a ballroom of attendees seated at round tables." />
-        </picture>
+        <video class="loop" muted loop playsinline preload="none" poster="/media/rehana-stage-loop-poster.jpg" width="1280" height="720" aria-label="Rehana Mohamed speaking on stage to a seated audience at the Executive Women’s Forum 2026 Annual Conference (silent clip)">
+            <source src="/media/rehana-stage-loop.mp4" type="video/mp4" />
+          </video>
+          <button class="vid-toggle loop-toggle" type="button" aria-label="Pause video" hidden>Pause</button>
         <figcaption>Executive Women’s Forum 2026 Annual Conference · Denver</figcaption>
       </figure>
     </div>
@@ -506,7 +518,6 @@
       <p class="section-label reveal">Watch</p>
       <h2 class="section-heading reveal" id="watch-h">Experience Rehana <em>on Stage</em></h2>
       <p class="lede reveal">Ideas are only as valuable as what people can do with them. Rehana brings intellectual depth, practical frameworks and an engaging delivery style to conversations that challenge how people think, lead and execute.</p>
-      <p class="watch-note reveal">Reviewing speakers for a conference? Ask for Rehana’s stage clip from the Executive Women’s Forum 2026 Annual Conference. <a class="text-link" href="mailto:rehana@rehanaspeaks.com?subject=Request%3A%20conference%20stage%20clip" data-track="clip_request_click">Request the clip</a></p>
     </div>
     <div class="reveal">
       <!-- SPEAKER VIDEO: to swap in the official reel, change data-video-id, data-title and the two caption lines below. Instructions are in the completion report. -->
@@ -520,6 +531,27 @@
       <div class="watch-meta">
         <span id="video-caption">Speaking excerpt · Maricopa High School, Maricopa, Arizona · November 2026. Rehana shows seniors how to evaluate a first job offer, after an introduction from Maricopa Unified School District.</span>
         <span><a class="text-link" href="https://www.youtube.com/watch?v=qcR1nR7zWB4" target="_blank" rel="noopener" id="video-yt-link">Watch on YouTube</a> · Captions: CC in the player</span>
+      </div>
+    </div>
+  </div>
+  <!-- CONFERENCE STAGE HIGHLIGHTS: click-to-load, same player as above -->
+  <div class="inner watch-grid stage-row">
+    <div>
+      <h3 class="stage-h reveal">Conference stage highlights</h3>
+      <p class="stage-p reveal">Reviewing speakers for a conference? See Rehana on stage at the Executive Women’s Forum 2026 Annual Conference in Denver, Colorado.</p>
+      <p class="reveal"><a href="https://calendly.com/rehana-niacinconsulting/speakingandpodcast" target="_blank" rel="noopener" class="btn-primary" data-track="check_availability_click" data-track-label="stage_highlights">Check availability</a></p>
+    </div>
+    <div class="reveal">
+      <div class="player" id="stage-video" data-video-id="Oxu-EwfBjns" data-title="Stage highlights: Rehana Mohamed at the Executive Women’s Forum 2026 Annual Conference">
+        <button class="player-btn" type="button" aria-label="Play silent stage highlights, 21 seconds. Opens the YouTube player.">
+          <img src="https://i.ytimg.com/vi/Oxu-EwfBjns/maxresdefault.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Rehana Mohamed speaking on stage to a seated audience at the Executive Women’s Forum 2026 Annual Conference." />
+          <span class="play-icon" aria-hidden="true"></span>
+          <span class="player-label">Stage highlights · 0:21 · Silent</span>
+        </button>
+      </div>
+      <div class="watch-meta">
+        <span>Executive Women’s Forum 2026 Annual Conference · Denver, Colorado · November 2026.</span>
+        <span><a class="text-link" href="https://www.youtube.com/watch?v=Oxu-EwfBjns" target="_blank" rel="noopener">Watch on YouTube</a> · No sound</span>
       </div>
     </div>
   </div>
@@ -539,10 +571,10 @@
 
     <article class="signature reveal" id="topic-indispensable">
       <figure class="photo">
-        <picture>
-          <source srcset="/images/rehana-mohamed-speaking-onstage.webp" type="image/webp" />
-          <img src="/images/rehana-mohamed-speaking-onstage.jpg" width="880" height="1100" loading="lazy" decoding="async" alt="Rehana Mohamed speaking with a microphone, mid-gesture." />
-        </picture>
+        <video class="loop" muted loop playsinline preload="none" poster="/media/rehana-speaking-loop-poster.jpg" width="720" height="1280" aria-label="Rehana Mohamed speaking and gesturing on stage (silent clip)">
+            <source src="/media/rehana-speaking-loop.mp4" type="video/mp4" />
+          </video>
+          <button class="vid-toggle loop-toggle" type="button" aria-label="Pause video" hidden>Pause</button>
       </figure>
       <div class="signature-body">
         <p class="kicker">Signature keynote · Leadership and capability</p>
@@ -642,11 +674,11 @@
     <p class="lede reveal">Each engagement below is confirmed and labeled by format.</p>
     <div class="rooms">
       <figure class="photo framed reveal">
-        <picture>
-          <source srcset="/images/rehana-mohamed-maricopa-high-school-session-2026.webp" type="image/webp" />
-          <img src="/images/rehana-mohamed-maricopa-high-school-session-2026.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Rehana Mohamed presenting from the stage of a tiered auditorium to Maricopa High School students working on laptops, with a slide reading Before you invest, test." />
-        </picture>
-        <figcaption>Classroom session · Maricopa High School, Maricopa, Arizona · November 2026</figcaption>
+        <video class="loop" muted loop playsinline preload="none" poster="/media/rehana-ballroom-loop-poster.jpg" width="1280" height="720" aria-label="Rehana Mohamed on stage before a full ballroom at the Executive Women’s Forum 2026 Annual Conference (silent clip)">
+            <source src="/media/rehana-ballroom-loop.mp4" type="video/mp4" />
+          </video>
+          <button class="vid-toggle loop-toggle" type="button" aria-label="Pause video" hidden>Pause</button>
+        <figcaption>Executive Women’s Forum 2026 Annual Conference · Denver, Colorado · November 2026</figcaption>
       </figure>
       <ul class="engagements reveal">
         <li>
@@ -704,10 +736,10 @@
       </div>
     </div>
     <figure class="photo framed reveal">
-      <picture>
-        <source srcset="/images/rehana-mohamed-leadership-table.webp" type="image/webp" />
-        <img src="/images/rehana-mohamed-leadership-table.jpg" width="880" height="1100" loading="lazy" decoding="async" alt="Rehana Mohamed mid-explanation with a group at a leadership table." />
-      </picture>
+      <video class="loop" muted loop playsinline preload="none" poster="/media/rehana-teaching-loop-poster.jpg" width="720" height="1280" aria-label="Rehana Mohamed teaching with her hands in motion, then speaking at a podium (silent clip)">
+            <source src="/media/rehana-teaching-loop.mp4" type="video/mp4" />
+          </video>
+          <button class="vid-toggle loop-toggle" type="button" aria-label="Pause video" hidden>Pause</button>
     </figure>
   </div>
 </section>
@@ -871,11 +903,11 @@
     </div>
     <div class="readers reveal">
       <figure class="photo">
-        <picture>
-          <source srcset="/images/readers-with-rehana-mohamed-books.webp" type="image/webp" />
-          <img src="/images/readers-with-rehana-mohamed-books.jpg" width="1200" height="900" loading="lazy" decoding="async" alt="Readers holding copies of Satin Gloves and Borrowed Clarity" />
-        </picture>
-        <figcaption>In readers’ hands: Satin Gloves and Borrowed Clarity</figcaption>
+        <video class="loop" muted loop playsinline preload="none" poster="/media/rehana-attendees-loop-poster.jpg" width="1280" height="720" aria-label="Rehana Mohamed taking a photo and talking with attendees after her talk (silent clip)">
+            <source src="/media/rehana-attendees-loop.mp4" type="video/mp4" />
+          </video>
+          <button class="vid-toggle loop-toggle" type="button" aria-label="Pause video" hidden>Pause</button>
+        <figcaption>With attendees at the Executive Women’s Forum 2026 Annual Conference</figcaption>
       </figure>
       <div>
         <p class="pull">Every talk on this page is anchored in a <strong>published body of work.</strong></p>
@@ -1004,8 +1036,8 @@
       <div class="res reveal">
         <p class="kicker">Video</p>
         <h3>Speaker video</h3>
-        <p>A speaking excerpt you can share with your committee, plus a conference stage clip on request.</p>
-        <div class="res-actions"><a href="#watch">Watch</a><a href="mailto:rehana@rehanaspeaks.com?subject=Request%3A%20conference%20stage%20clip" data-track="clip_request_click">Request stage clip</a></div>
+        <p>A speaking excerpt and conference stage highlights you can share with your committee.</p>
+        <div class="res-actions"><a href="#watch">Watch</a><a href="#stage-video">Stage highlights</a></div>
       </div>
       <div class="res reveal">
         <p class="kicker">Headshots &amp; introduction</p>
@@ -1042,10 +1074,10 @@
   <div class="inner">
     <div class="invite-top">
       <figure class="photo framed invite-photo reveal">
-        <picture>
-          <source srcset="/images/rehana-mohamed-speaking-onstage-wide.webp" type="image/webp" />
-          <img src="/images/rehana-mohamed-speaking-onstage-wide.jpg" width="880" height="1100" loading="lazy" decoding="async" alt="Rehana Mohamed addressing an audience with a microphone." />
-        </picture>
+        <video class="loop" muted loop playsinline preload="none" poster="/media/rehana-closing-loop-poster.jpg" width="720" height="1280" aria-label="Rehana Mohamed on stage, then facing the audience (silent clip)">
+            <source src="/media/rehana-closing-loop.mp4" type="video/mp4" />
+          </video>
+          <button class="vid-toggle loop-toggle" type="button" aria-label="Pause video" hidden>Pause</button>
       </figure>
       <div>
         <p class="section-label reveal">Book Rehana</p>
@@ -1163,8 +1195,7 @@
   links.addEventListener('click', function (e) { if (e.target.tagName === 'A') { toggle.setAttribute('aria-expanded', 'false'); links.classList.remove('open'); } });
 
   /* Speaker video: click-to-load YouTube (privacy-enhanced). Swap data-video-id to change the video. */
-  var player = document.getElementById('speaker-video');
-  if (player) {
+  document.querySelectorAll('.player[data-video-id]').forEach(function (player) {
     var btn = player.querySelector('.player-btn');
     var vid = player.getAttribute('data-video-id');
     var img = btn.querySelector('img');
@@ -1178,7 +1209,7 @@
       player.replaceChild(f, btn); f.focus();
       track('speaker_video_play', { video_id: vid, video_title: f.title });
     });
-  }
+  });
 
   /* Book-signing clip: silent, plays only when visible, never with reduced motion */
   var sv = document.getElementById('signing-video'), st = document.getElementById('signing-toggle');
@@ -1191,6 +1222,19 @@
       new IntersectionObserver(function (en) { en.forEach(function (x) { if (x.isIntersecting && !userPaused) { sv.play().catch(function(){}); } else if (!x.isIntersecting) { sv.pause(); } }); }, { threshold: 0.4 }).observe(sv);
     }
   }
+
+  /* Silent speaking loops: load and play only when visible, never with reduced motion or data saver */
+  var saver = navigator.connection && navigator.connection.saveData;
+  document.querySelectorAll('video.loop').forEach(function (v) {
+    var b = v.parentNode.querySelector('.loop-toggle'), held = reduce || saver;
+    function label() { var on = !v.paused; b.textContent = on ? 'Pause' : 'Play'; b.setAttribute('aria-label', (on ? 'Pause' : 'Play') + ' video'); }
+    v.muted = true; b.hidden = false; label();
+    b.addEventListener('click', function () { if (v.paused) { held = false; v.play().catch(function(){}); } else { held = true; v.pause(); } });
+    v.addEventListener('play', label); v.addEventListener('pause', label);
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (en) { en.forEach(function (x) { if (x.isIntersecting && !held) { v.play().catch(function(){}); } else if (!x.isIntersecting) { v.pause(); } }); }, { threshold: 0.25 }).observe(v);
+    }
+  });
 
   /* Topic buttons pre-select the inquiry form */
   var topicSel = document.getElementById('f-topic');
